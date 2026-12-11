@@ -17,10 +17,12 @@ For coding languages, I am proficient in HTML, CSS, and vanilla JavaScript. I am
 - www.linkedin.com/in/samantha-orr-b97aa52b9
 
 ## 🎓 Goals
-My goal after graduation is to continue strengthening my skills as a web developer and learn as much new information as I can. So I will benefit myself by finding a job at a relatively well-known technology company to secure a role as a web developer. My main focus after graduating will be to dedicate my time to earning certifications through web development programs. To strengthen and hone my skills as a full-stack web developer.
+After graduating in August, I will continue strengthening my skills as a web developer and adapt to new evolving technology by continuously learning. So I will benefit myself by successfully finding a job at a relatively well-known technology company to secure a role as a full-stack web developer. My main focus is to dedicate my time to earning certifications through web development programs to hone and strengthen my skills as a web developer.
 
 
 ## 📚 Portfolio 
+This is my Adobe Behance profile https://www.behance.net/samanthaorr1 which consists of a few websites I've developed and an animation I created as well. I'm very proud of these projects as they are a reflection of my progress and growth in my skills during my time at Arizona State University.
+
 I’ve been working on a personal portfolio website for the past six months, and it is still a work in progress, but it can be viewed here https://saorr2.github.io/01-prj-personal-site/#projects. However, below in the pinned section are a few projects I’ve created and am very proud of! When I have more free time, I will take the opportunity to focus on improving my website and integrating new skills and information I've learned, along with new projects I've worked on.
 
 
